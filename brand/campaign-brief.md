@@ -40,6 +40,9 @@ ShiftSA is a South African micro-gig marketplace. The app copy supports vetted/I
 | Buyer feed | Saturday help / post a gig | 1080 × 1350 | `campaign-hero.svg`, `campaign-hero.png` |
 | Buyer story | Saturday, Sorted. / full-story hook | 1080 × 1920 | `campaign-story.svg`, `campaign-story.png` |
 | Worker post | Find your next local gig | 1080 × 1350 | `campaign-worker.svg`, `campaign-worker.png` |
+| Gig-owner feed | Got a gig? Need a worker? | 1080 × 1350 | `gig-owner-feed.svg`, `gig-owner-feed.png` |
+| Gig-owner story | Gigs need people | 1080 × 1920 | `gig-owner-story.svg`, `gig-owner-story.png` |
+| Marketplace match | Gigs need people. People need gigs. | 1080 × 1350 | `marketplace-match.svg`, `marketplace-match.png` |
 | Brand board | Palette, voice, typography and cue | 1920 × 1080 | `brand-guide.svg`, `brand-guide.png` |
 | Logo | Horizontal brand lockup | 1200 × 400 | `shiftsa-logo.svg`, `shiftsa-logo.png` |
 | App mark | Icon / avatar | 512 × 512 | `shiftsa-mark.svg`, `shiftsa-mark.png` |
@@ -55,17 +58,20 @@ All designs were created as custom native-size Canva designs from uploaded asset
 | Buyer feed | `DAHfIB12I9k` | https://www.canva.com/design/DAHfIB12I9k/edit | `427aa79b-bef3-4105-bbbf-106400cc18e3` |
 | Buyer story | `DAHfIIAq1I4` | https://www.canva.com/design/DAHfIIAq1I4/edit | `d8d62e90-5936-440d-8118-6a110ae86a5a` |
 | Worker post | `DAHfIEXOEoQ` | https://www.canva.com/design/DAHfIEXOEoQ/edit | `d9cbbf19-cdfc-47de-8468-c5f527533575` |
+| Gig-owner feed | `DAHfIB5OOTw` | https://www.canva.com/design/DAHfIB5OOTw/edit | `24ea4b88-edfe-4d29-a393-1f06f2738b46` |
+| Gig-owner story | `DAHfIEfDvFk` | https://www.canva.com/design/DAHfIEfDvFk/edit | `0c659ec0-25b3-4855-b056-7804852fe5c5` |
+| Marketplace match | `DAHfIBc3e-A` | https://www.canva.com/design/DAHfIBc3e-A/edit | `a26439e7-e2ba-47c3-9dc2-f4adc22d7af7` |
 | Brand board | `DAHfIP1-uqU` | https://www.canva.com/design/DAHfIP1-uqU/edit | `9be73032-f75e-424f-92ad-087cb47df57a` |
 | Logo | `DAHfIDM82fA` | https://www.canva.com/design/DAHfIDM82fA/edit | `9daad1ec-e8f2-4350-a872-f12592d5e317` |
 | App mark | `DAHfIO0nGAA` | https://www.canva.com/design/DAHfIO0nGAA/edit | `05885ee5-1876-4b2a-9e17-5769be6ef18c` |
 
-Canva page metadata confirmed all six native dimensions listed above. Every PNG export job returned `success`. PDF proofs were also generated and their text was checked for the buyer feed, buyer story, worker post, brand board, and logo. The icon-only app mark has no meaningful text to extract; its page metadata and export jobs are the available checks.
+Canva page metadata confirmed all nine native dimensions listed above. Every PNG export job returned `success`. PDF proofs were also generated and their text was checked for the buyer feed, buyer story, worker post, gig-owner feed, gig-owner story, marketplace match, brand board, and logo. The icon-only app mark has no meaningful text to extract; its page metadata and export jobs are the available checks.
 
 **Download limitation:** the sandbox blocked direct downloads from `export-download.canva.com`, so the signed PNG files could not be saved locally for pixel inspection. The temporary signed URLs are intentionally not embedded here. Use the Canva edit links above to download the final PNGs from the connected account.
 
 ## 5. Ready-to-use copy
 
-See `campaign-copy.md` for captions and channel copy.
+See `campaign-copy.md` for the original captions and `gig-owner-copy.md` for the gig-owner and marketplace-matching captions.
 
 **Publishing requirement:** add the live ShiftSA app URL to the final post or ad destination before publication. No live app URL was supplied in the source brief, so none is invented here.
 
