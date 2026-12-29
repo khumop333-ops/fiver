@@ -1,0 +1,18 @@
+# ShiftSA brand kit
+
+Start with **`campaign-brief.md`** for the strategy, brand system, Canva design IDs, and verification notes. Use **`campaign-copy.md`** for ready-to-publish captions.
+
+## Visual assets
+
+- `campaign-hero.png` / `.svg` — buyer feed, 1080 × 1350
+- `campaign-story.png` / `.svg` — buyer story, 1080 × 1920
+- `campaign-worker.png` / `.svg` — worker post, 1080 × 1350
+- `brand-guide.png` / `.svg` — brand board, 1920 × 1080
+- `shiftsa-logo.png` / `.svg` — horizontal logo, 1200 × 400
+- `shiftsa-mark.png` / `.svg` — app mark, 512 × 512
+
+The Canva designs are editable in the connected Canva account. The SVG files are the local editable sources; the PNGs are source renders uploaded to Canva.
+
+Campaign line: **Saturday, Sorted.**
+
+Brand line: **Vetted local help, sorted.**
