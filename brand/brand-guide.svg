@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+      <rect x="0" y="0" width="1920" height="1080" rx="0" fill="#F7F7F5"/>
+      <g transform="translate(70 55) scale(0.25)">
+      <rect x="36" y="36" width="440" height="440" rx="110" fill="#0F766E"/>
+      <path d="M256 102 L368 145 V235 C368 323 321 378 256 410 C191 378 144 323 144 235 V145 Z" fill="#FFFFFF"/>
+      <path d="M193 253 L239 299 L326 202" fill="none" stroke="#0F766E" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="374" cy="116" r="30" fill="#B45309"/>
+    </g>
+      <text x="225" y="140" font-family="DejaVu Sans, Arial, sans-serif" font-size="54" font-weight="700" fill="#111111">Shift<tspan fill="#0F766E">SA</tspan></text>
+      <text x="80" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="700" fill="#111111">Brand system</text>
+      <text x="82" y="310" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="700" fill="#0F766E" letter-spacing="3">SATURDAY, SORTED.</text>
+      <text x="80" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="700" fill="#5A5A58" letter-spacing="2">PALETTE</text>
+      <rect x="80" y="430" width="150" height="100" rx="14" fill="#111111"/>
+      <text x="155" y="558" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111">INK</text>
+      <text x="155" y="582" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#5A5A58">#111111</text>
+      <rect x="250" y="430" width="150" height="100" rx="14" fill="#0F766E"/>
+      <text x="325" y="558" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111">TEAL</text>
+      <text x="325" y="582" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#5A5A58">#0F766E</text>
+      <rect x="420" y="430" width="150" height="100" rx="14" fill="#B45309"/>
+      <text x="495" y="558" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111">AMBER</text>
+      <text x="495" y="582" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#5A5A58">#B45309</text>
+      <rect x="590" y="430" width="150" height="100" rx="14" fill="#FFFFFF" stroke="#E5E5E0" stroke-width="2"/>
+      <text x="665" y="558" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700" fill="#111111">PAPER</text>
+      <text x="665" y="582" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#5A5A58">#FFFFFF</text>
+      <rect x="80" y="660" width="660" height="250" rx="22" fill="#FFFFFF" stroke="#E5E5E0" stroke-width="2"/>
+      <text x="115" y="720" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#5A5A58" letter-spacing="2">TYPE</text>
+      <text x="115" y="785" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#111111">Inter / Arial</text>
+      <text x="115" y="840" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="400" fill="#5A5A58">Bold headlines. Clear body copy.</text>
+      <text x="115" y="880" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="400" fill="#5A5A58">Large type for small screens.</text>
+      <rect x="790" y="390" width="510" height="520" rx="26" fill="#111111"/>
+      <text x="835" y="475" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#B45309" letter-spacing="2">VOICE</text>
+      <text x="835" y="555" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">Warm. Practical.</text>
+      <text x="835" y="615" font-family="DejaVu Sans, Arial, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF">Local. Honest.</text>
+      <text x="835" y="710" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="400" fill="#D4D4D8">“When Saturday plans</text>
+      <text x="835" y="752" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="400" fill="#D4D4D8">need a hand, ShiftSA.”</text>
+      <text x="835" y="845" font-family="DejaVu Sans, Arial, sans-serif" font-size="21" font-weight="400" fill="#A1A1AA">No broetry. No invented stats.</text>
+      <rect x="1350" y="390" width="490" height="520" rx="26" fill="#FFFFFF" stroke="#E5E5E0" stroke-width="2"/>
+      <text x="1390" y="465" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#5A5A58" letter-spacing="2">THE CUE</text>
+      <g transform="translate(1450 510) scale(0.72)">
+      <rect x="0" y="20" width="240" height="220" rx="28" fill="#B45309"/>
+      <rect x="0" y="20" width="240" height="62" rx="28" fill="#92400E"/>
+      <rect x="0" y="58" width="240" height="24" fill="#92400E"/>
+      <rect x="48" y="0" width="18" height="58" rx="9" fill="#111111"/>
+      <rect x="174" y="0" width="18" height="58" rx="9" fill="#111111"/>
+      <text x="120" y="154" font-family="DejaVu Sans, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF" text-anchor="middle">SAT</text>
+      <text x="120" y="202" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="3">PLANS</text>
+    </g>
+      <g transform="translate(1650 535) scale(0.55)">
+      <path d="M100 0 L190 34 V100 C190 158 154 194 100 220 C46 194 10 158 10 100 V34 Z" fill="#0F766E"/>
+      <path d="M52 105 L86 139 L151 66" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+      <text x="1390" y="805" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#111111">Calendar + shield</text>
+      <text x="1390" y="850" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="400" fill="#5A5A58">Repeat in every asset.</text>
+      <text x="80" y="1010" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#0F766E" letter-spacing="2">ONE MOMENT. ONE CUE. ONE DEFAULT.</text>
+    </svg>
