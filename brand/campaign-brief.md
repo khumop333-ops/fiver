@@ -49,6 +49,10 @@ ShiftSA is a South African micro-gig marketplace. The app copy supports vetted/I
 
 The SVG files are editable vector sources. The PNG files are local source renders used to populate Canva; they are not represented as Canva-downloaded exports.
 
+### Video ad derivatives
+
+Three original captioned MP4s extend the gig-owner and matching concepts into motion: gig-owner feed at 1080 × 1350, gig-owner story at 1080 × 1920, and marketplace match at 1080 × 1350. Each runs 14.47 seconds at 30 fps and ends on the corresponding static CTA card. See `video-ads.md` for Drive links, scene timing, and verification. These are separate motion-graphic deliverables, not Canva-downloaded exports.
+
 ## 4. Canva Free designs
 
 All designs were created as custom native-size Canva designs from uploaded assets. No Enterprise autofill, Pro brand template, or Pro resize operation was used.
@@ -71,7 +75,7 @@ Canva page metadata confirmed all nine native dimensions listed above. Every PNG
 
 ## 5. Ready-to-use copy
 
-See `campaign-copy.md` for the original captions and `gig-owner-copy.md` for the gig-owner and marketplace-matching captions.
+See `campaign-copy.md` for the original captions, `gig-owner-copy.md` for the gig-owner and marketplace-matching captions, and `video-ads.md` for video captions and production notes.
 
 **Publishing requirement:** add the live ShiftSA app URL to the final post or ad destination before publication. No live app URL was supplied in the source brief, so none is invented here.
 
@@ -89,7 +93,7 @@ The accessible `khumop333-ops` inventory contained 62 repositories (28 non-forks
 - **`skills-creator`** — inspected the brand-guidelines and canvas-design skills. Applied: visual-first composition, explicit font fallbacks, and strict spacing/non-overlap checks. Its other brand colors and fonts were not copied.  
   https://github.com/khumop333-ops/skills-creator/tree/main/skills/brand-guidelines  
   https://github.com/khumop333-ops/skills-creator/tree/main/skills/canvas-design
-- **`nextlevelbuilder-ui-ux-pro-max-skill-Public`, `vision`, and `video-use`** — reviewed their available design/motion trees. Motion references were not used because this delivery is a static Canva Free campaign.  
+- **`nextlevelbuilder-ui-ux-pro-max-skill-Public`, `vision`, and `video-use`** — reviewed their available design/motion trees. The static Canva Free kit remains unchanged; the separate MP4 derivatives use original scene transitions and do not copy external motion assets.
   https://github.com/khumop333-ops/nextlevelbuilder-ui-ux-pro-max-skill-Public  
   https://github.com/khumop333-ops/vision  
   https://github.com/khumop333-ops/video-use

@@ -1,6 +1,6 @@
 # ShiftSA brand kit
 
-Start with **`campaign-brief.md`** for the strategy, brand system, Canva design IDs, and verification notes. Use **`campaign-copy.md`** for the original captions and **`gig-owner-copy.md`** for the gig-owner and marketplace-matching captions.
+Start with **`campaign-brief.md`** for the strategy, brand system, Canva design IDs, and verification notes. Use **`campaign-copy.md`** for the original captions, **`gig-owner-copy.md`** for the gig-owner and marketplace-matching captions, and **`video-ads.md`** for the three captioned MP4 video derivatives and their Drive links.
 
 ## Visual assets
 
@@ -15,6 +15,10 @@ Start with **`campaign-brief.md`** for the strategy, brand system, Canva design 
 - `shiftsa-mark.png` / `.svg` — app mark, 512 × 512
 
 The Canva designs are editable in the connected Canva account. The SVG files are the local editable sources; the PNGs are source renders uploaded to Canva.
+
+## Video derivatives
+
+Three original motion-graphic MP4s accompany the static kit: gig-owner feed (1080 × 1350), gig-owner story (1080 × 1920), and marketplace match (1080 × 1350). They are captioned, sound-off-friendly videos with scene transitions and the existing CTA cards. See **`video-ads.md`** for links, timing, and verification.
 
 Campaign line: **Saturday, Sorted.**
 
